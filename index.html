@@ -3,64 +3,87 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wildlife Foundation</title>
+    <title>Wildheaven</title>
     <link rel="icon" href="./assets/icons/wild.ico">
     <link rel="stylesheet" href="styles.css"> 
 </head>
 <body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-follower"></div>
+
+    <!-- Animated Leaves Container -->
+    <div class="leaves-container"></div>
 
     <header class="hero-section">
         <div class="header-bar">
-            <span class="logo">Wildlife Foundation</span>
+            <span class="logo">Wildheaven Foundation</span>
             <nav class="main-nav">
+                <a href="#approach">Our Approach</a>
+                <a href="#portfolio">Our Work</a>
+                <a href="#about">About Us</a>
+                <a href="#impact">Impact</a>
+                <a href="#contact" class="cta-button">Get Involved</a>
             </nav>
+            <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </div>
         
         <div class="hero-content">
-            <h1>We can do more than co-exist.</h1>
+            <h1 class="scroll-animate">We can do more than co-exist.</h1>
+            <p class="hero-subheading scroll-animate">Protecting wildlife, preserving nature, promoting harmony</p>
+            <a href="#approach" class="cta-button scroll-animate">Explore Our Mission</a>
         </div>
         <div class="hero-background">
-            <img src="./assets/images/mountains.png" alt="cloudy mountains">
+            <img src="./assets/images/mountains.png" alt="Cloudy mountains with wildlife" data-src="./assets/images/mountains.png" class="lazy">
         </div>
     </header>
-    <section id="middle" class="herobottom">
+
+    <!-- Mobile Menu Overlay -->
+    <div class="nav-overlay"></div>
+
+    <section id="middle" class="herobottom scroll-animate">
         <div class="container">
             <p class="hero-subheading">Together, we can protect the wild that protects us.</p>
             <p class="hero-tagline">We rescue, rehabilitate, and release wildlife that has been abandoned, displaced, or injured — restoring balance between humans and nature.</p>
         </div>
     </section>
+
     <section id="approach" class="approach-section">
         <div class="container">
-            <h2 class="section-title">Approach</h2>
-            <p class="section-subtitle">Protecting life through compassion, conservation, and community.</p>
+            <h2 class="section-title scroll-animate">Our Approach</h2>
+            <p class="section-subtitle scroll-animate">Protecting life through compassion, conservation, and community.</p>
 
             <div class="approach-grid">
-                <div class="approach-item">
-                    <img src="./assets/images/wild-animal-rescue.png" alt="Rescued leopard resting safely in a sanctuary">
+                <div class="approach-item scroll-animate">
+                    <img src="./assets/images/wild-animal-rescue.png" alt="Rescued leopard resting safely in a sanctuary" data-src="./assets/images/wild-animal-rescue.png" class="lazy">
                     <div class="text-content">
                         <h3>RESCUE & REHABILITATION</h3>
                         <p>Our teams respond to calls from villages and towns to rescue wild animals that have strayed from their natural habitats. Each animal receives professional medical care and safe rehabilitation before release.</p>
                     </div>
                 </div>
 
-                <div class="approach-item">
-                    <img src="./assets/images/forest-protection.png" alt="Dense green forest canopy">
+                <div class="approach-item scroll-animate">
+                    <img src="./assets/images/forest-protection.png" alt="Dense green forest canopy" data-src="./assets/images/forest-protection.png" class="lazy">
                     <div class="text-content">
                         <h3>HABITAT PROTECTION</h3>
                         <p>We work with forest departments and local communities to restore damaged ecosystems and ensure that wildlife has safe, thriving environments to return to.</p>
                     </div>
                 </div>
 
-                <div class="approach-item">
-                    <img src="./assets/images/community-awareness.png" alt="Volunteers conducting wildlife awareness programs">
+                <div class="approach-item scroll-animate">
+                    <img src="./assets/images/community-awareness.png" alt="Volunteers conducting wildlife awareness programs" data-src="./assets/images/community-awareness.png" class="lazy">
                     <div class="text-content">
                         <h3>COMMUNITY AWARENESS</h3>
                         <p>We educate and empower local communities to live harmoniously with wildlife, preventing conflict and spreading awareness about conservation practices.</p>
                     </div>
                 </div>
 
-                <div class="approach-item">
-                    <img src="./assets/images/wildlife-technology.png" alt="Wildlife monitoring technology in use">
+                <div class="approach-item scroll-animate">
+                    <img src="./assets/images/wildlife-technology.png" alt="Wildlife monitoring technology in use" data-src="./assets/images/wildlife-technology.png" class="lazy">
                     <div class="text-content">
                         <h3>MONITORING & RESEARCH</h3>
                         <p>Using modern tracking and medical technologies, we monitor rescued animals and study their adaptation patterns to improve future conservation efforts.</p>
@@ -72,20 +95,68 @@
 
     <section id="portfolio" class="portfolio-section">
         <div class="container">
-            <h2 class="section-title">Our Work</h2>
-            <p class="section-subtitle">Every rescue tells a story of hope, compassion, and second chances.</p>
+            <h2 class="section-title scroll-animate">Our Work</h2>
+            <p class="section-subtitle scroll-animate">Every rescue tells a story of hope, compassion, and second chances.</p>
         </div>
 
         <div class="portfolio-grid">
-            <div class="portfolio-item"><img src="./assets/images/rescued-elephant.png" alt="Rescued elephant being treated"></div>
-            <div class="portfolio-item"><img src="./assets/images/injured-bird-care.png" alt="Veterinarian caring for an injured bird"></div>
-            <div class="portfolio-item"><img src="./assets/images/releasing-deer.png" alt="Releasing a rehabilitated deer back into the forest"></div>
-            <div class="portfolio-item"><img src="./assets/images/monkey-rescue.png" alt="Rescue team saving a monkey from a town area"></div>
-            <div class="portfolio-item"><img src="./assets/images/snake-relocation.png" alt="Forest officer relocating a snake safely"></div>
-            <div class="portfolio-item"><img src="./assets/images/animal-medical-unit.png" alt="Wildlife medical treatment unit"></div>
-            <div class="portfolio-item"><img src="./assets/images/forest-replanting.png" alt="Volunteers replanting native trees"></div>
-            <div class="portfolio-item"><img src="./assets/images/bird-sanctuary.png" alt="Birds flying over a safe sanctuary"></div>
-            <div class="portfolio-item info-card">
+            <div class="portfolio-item scroll-animate">
+                <img src="./assets/images/rescued-elephant.png" alt="Rescued elephant being treated" data-src="./assets/images/rescued-elephant.png" class="lazy">
+                <div class="portfolio-overlay">
+                    <h3>Elephant Rescue</h3>
+                    <p>Medical care for injured wildlife</p>
+                </div>
+            </div>
+            <div class="portfolio-item scroll-animate">
+                <img src="./assets/images/injured-bird-care.png" alt="Veterinarian caring for an injured bird" data-src="./assets/images/injured-bird-care.png" class="lazy">
+                <div class="portfolio-overlay">
+                    <h3>Bird Rehabilitation</h3>
+                    <p>Specialized avian care</p>
+                </div>
+            </div>
+            <div class="portfolio-item scroll-animate">
+                <img src="./assets/images/releasing-deer.png" alt="Releasing a rehabilitated deer back into the forest" data-src="./assets/images/releasing-deer.png" class="lazy">
+                <div class="portfolio-overlay">
+                    <h3>Wildlife Release</h3>
+                    <p>Returning animals to nature</p>
+                </div>
+            </div>
+            <div class="portfolio-item scroll-animate">
+                <img src="./assets/images/monkey-rescue.png" alt="Rescue team saving a monkey from a town area" data-src="./assets/images/monkey-rescue.png" class="lazy">
+                <div class="portfolio-overlay">
+                    <h3>Urban Rescue</h3>
+                    <p>Saving wildlife in human habitats</p>
+                </div>
+            </div>
+            <div class="portfolio-item scroll-animate">
+                <img src="./assets/images/snake-relocation.png" alt="Forest officer relocating a snake safely" data-src="./assets/images/snake-relocation.png" class="lazy">
+                <div class="portfolio-overlay">
+                    <h3>Snake Relocation</h3>
+                    <p>Safe handling and release</p>
+                </div>
+            </div>
+            <div class="portfolio-item scroll-animate">
+                <img src="./assets/images/animal-medical-unit.png" alt="Wildlife medical treatment unit" data-src="./assets/images/animal-medical-unit.png" class="lazy">
+                <div class="portfolio-overlay">
+                    <h3>Medical Unit</h3>
+                    <p>Emergency care facilities</p>
+                </div>
+            </div>
+            <div class="portfolio-item scroll-animate">
+                <img src="./assets/images/forest-replanting.png" alt="Volunteers replanting native trees" data-src="./assets/images/forest-replanting.png" class="lazy">
+                <div class="portfolio-overlay">
+                    <h3>Reforestation</h3>
+                    <p>Restoring natural habitats</p>
+                </div>
+            </div>
+            <div class="portfolio-item scroll-animate">
+                <img src="./assets/images/bird-sanctuary.png" alt="Birds flying over a safe sanctuary" data-src="./assets/images/bird-sanctuary.png" class="lazy">
+                <div class="portfolio-overlay">
+                    <h3>Sanctuary</h3>
+                    <p>Protected wildlife areas</p>
+                </div>
+            </div>
+            <div class="portfolio-item info-card scroll-animate">
                 <div class="project-info">
                     <p>SEE OUR IMPACT</p>
                     <p>EXPLORE PROJECTS &rarr;</p>
@@ -96,25 +167,25 @@
 
     <section id="about" class="about-section">
         <div class="about-background">
-            <img src="./assets/images/about-wildlife-foundation.png" alt="Forest landscape with sunlight filtering through trees">
+            <img src="./assets/images/about-wildlife-foundation.png" alt="Forest landscape with sunlight filtering through trees" data-src="./assets/images/about-wildlife-foundation.png" class="lazy">
         </div>
         <div class="about-content container">
-            <h2 class="section-title">About Us</h2>
-            <p class="about-text">The Wildlife Foundation is a non-profit organization dedicated to the protection and welfare of wild animals. Our mission is to rescue, heal, and return displaced or injured wildlife to their natural homes while promoting awareness about human-wildlife coexistence.</p>
+            <h2 class="section-title scroll-animate">About Us</h2>
+            <p class="about-text scroll-animate">The Wildlife Foundation is a non-profit organization dedicated to the protection and welfare of wild animals. Our mission is to rescue, heal, and return displaced or injured wildlife to their natural homes while promoting awareness about human-wildlife coexistence.</p>
         </div>
         <div class="team-members">
-            <div class="team-member">
-                <img src="./assets/images/team-member-1.png" alt="Portrait of Raghav Sharma">
+            <div class="team-member scroll-animate">
+                <img src="./assets/images/team-member-1.png" alt="Portrait of Raghav Sharma" data-src="./assets/images/team-member-1.png" class="lazy">
                 <h4>RAGHAV SHARMA</h4>
                 <p>Founder & Wildlife Conservationist</p>
             </div>
-            <div class="team-member">
-                <img src="./assets/images/team-member-2.png" alt="Portrait of Anjali Mehra">
+            <div class="team-member scroll-animate">
+                <img src="./assets/images/team-member-2.png" alt="Portrait of Anjali Mehra" data-src="./assets/images/team-member-2.png" class="lazy">
                 <h4>ANJALI MEHRA</h4>
                 <p>Operations Director</p>
             </div>
-            <div class="team-member">
-                <img src="./assets/images/team-member-3.png" alt="Portrait of Dr. Arjun Patel">
+            <div class="team-member scroll-animate">
+                <img src="./assets/images/team-member-3.png" alt="Portrait of Dr. Arjun Patel" data-src="./assets/images/team-member-3.png" class="lazy">
                 <h4>DR. ARJUN PATEL</h4>
                 <p>Chief Veterinary Officer</p>
             </div>
@@ -123,60 +194,108 @@
 
     <section class="mentors-section">
         <div class="container">
-            <h2 class="section-title">Advisors & Supporters</h2>
-            <p class="section-subtitle">Guided by experts in ecology, veterinary medicine, and environmental policy.</p>
-            <div class="mentor-images">
-                <img src="./assets/images/mentor-avatar-1.png" alt="Environmental scientist">
-                <img src="./assets/images/mentor-avatar-2.png" alt="Forest officer">
-                <img src="./assets/images/mentor-avatar-3.png" alt="Veterinarian">
-                <img src="./assets/images/mentor-avatar-4.png" alt="Conservationist">
-                <img src="./assets/images/mentor-avatar-5.png" alt="Biologist">
-                <img src="./assets/images/mentor-avatar-6.png" alt="NGO advisor">
-                <img src="./assets/images/mentor-avatar-7.png" alt="Community educator">
-                <img src="./assets/images/mentor-avatar-8.png" alt="Wildlife photographer">
-                <img src="./assets/images/mentor-avatar-9.png" alt="Forest ranger">
-                <img src="./assets/images/mentor-avatar-10.png" alt="Wildlife researcher">
+            <h2 class="section-title scroll-animate">Advisors & Supporters</h2>
+            <p class="section-subtitle scroll-animate">Guided by experts in ecology, veterinary medicine, and environmental policy.</p>
+            <div class="mentors-wrapper">
+                <div class="mentor-images">
+                    <img src="./assets/images/mentor-avatar-1.png" alt="Environmental scientist" data-src="./assets/images/mentor-avatar-1.png" class="lazy">
+                    <img src="./assets/images/mentor-avatar-2.png" alt="Forest officer" data-src="./assets/images/mentor-avatar-2.png" class="lazy">
+                    <img src="./assets/images/mentor-avatar-3.png" alt="Veterinarian" data-src="./assets/images/mentor-avatar-3.png" class="lazy">
+                    <img src="./assets/images/mentor-avatar-4.png" alt="Conservationist" data-src="./assets/images/mentor-avatar-4.png" class="lazy">
+                    <img src="./assets/images/mentor-avatar-5.png" alt="Biologist" data-src="./assets/images/mentor-avatar-5.png" class="lazy">
+                    <img src="./assets/images/mentor-avatar-6.png" alt="NGO advisor" data-src="./assets/images/mentor-avatar-6.png" class="lazy">
+                    <img src="./assets/images/mentor-avatar-7.png" alt="Community educator" data-src="./assets/images/mentor-avatar-7.png" class="lazy">
+                    <img src="./assets/images/mentor-avatar-8.png" alt="Wildlife photographer" data-src="./assets/images/mentor-avatar-8.png" class="lazy">
+                    <img src="./assets/images/mentor-avatar-9.png" alt="Forest ranger" data-src="./assets/images/mentor-avatar-9.png" class="lazy">
+                    <img src="./assets/images/mentor-avatar-10.png" alt="Wildlife researcher" data-src="./assets/images/mentor-avatar-10.png" class="lazy">
+                    <!-- Duplicate for seamless scroll -->
+                    <img src="./assets/images/mentor-avatar-1.png" alt="Environmental scientist" data-src="./assets/images/mentor-avatar-1.png" class="lazy">
+                    <img src="./assets/images/mentor-avatar-2.png" alt="Forest officer" data-src="./assets/images/mentor-avatar-2.png" class="lazy">
+                    <img src="./assets/images/mentor-avatar-3.png" alt="Veterinarian" data-src="./assets/images/mentor-avatar-3.png" class="lazy">
+                    <img src="./assets/images/mentor-avatar-4.png" alt="Conservationist" data-src="./assets/images/mentor-avatar-4.png" class="lazy">
+                    <img src="./assets/images/mentor-avatar-5.png" alt="Biologist" data-src="./assets/images/mentor-avatar-5.png" class="lazy">
+                    <img src="./assets/images/mentor-avatar-6.png" alt="NGO advisor" data-src="./assets/images/mentor-avatar-6.png" class="lazy">
+                    <img src="./assets/images/mentor-avatar-7.png" alt="Community educator" data-src="./assets/images/mentor-avatar-7.png" class="lazy">
+                    <img src="./assets/images/mentor-avatar-8.png" alt="Wildlife photographer" data-src="./assets/images/mentor-avatar-8.png" class="lazy">
+                    <img src="./assets/images/mentor-avatar-9.png" alt="Forest ranger" data-src="./assets/images/mentor-avatar-9.png" class="lazy">
+                    <img src="./assets/images/mentor-avatar-10.png" alt="Wildlife researcher" data-src="./assets/images/mentor-avatar-10.png" class="lazy">
+                </div>
             </div>
         </div>
     </section>
 
-    <section class="impact-section">
+    <section id="impact" class="impact-section">
         <div class="container">
-            <p class="impact-tagline">A PROMISE TO PROTECT</p>
-            <p class="impact-description">Every life saved strengthens the wild we share. Since 2010, we’ve rescued over 12,000 animals and helped restore 3,000+ acres of natural habitat.</p>
-            <div class="statistic">
+            <p class="impact-tagline scroll-animate">A PROMISE TO PROTECT</p>
+            <p class="impact-description scroll-animate">Every life saved strengthens the wild we share. Since 2010, we've rescued over 12,000 animals and helped restore 3,000+ acres of natural habitat.</p>
+            <div class="statistic scroll-animate">
                 <span>12,000+</span>
             </div>
+            <div class="additional-stats">
+                <div class="stat-item scroll-animate">
+                    <span class="stat-number">3,000+</span>
+                    <span class="stat-label">Acres Restored</span>
+                </div>
+                <div class="stat-item scroll-animate">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Species Protected</span>
+                </div>
+                <div class="stat-item scroll-animate">
+                    <span class="stat-number">200+</span>
+                    <span class="stat-label">Volunteers</span>
+                </div>
+            </div>
         </div>
     </section>
 
-<footer class="main-footer">
-  <div class="cta-banner">
-    <img src="./assets/images/releasing-deer.png" alt="Jellyfish" class="jellyfish-art">
+    <footer class="main-footer" id="contact">
+        <div class="cta-banner">
+            <div class="cta-content">
+                <div class="signup-contact">
+                    <!-- Email signup form (left) -->
+                    <form class="signup-form scroll-animate">
+                        <h3>Stay Updated</h3>
+                        <p>Join our newsletter for wildlife conservation updates</p>
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
 
-    <div class="cta-content">
-      <div class="signup-contact">
-        <!-- Email signup form (left) -->
-        <form class="signup-form">
-          <input type="email" placeholder="Your email">
-          <button type="submit">Subscribe</button>
-        </form>
-
-        <!-- Contact details (right) -->
-        <div class="contact-details">
-          <p>Contact: info@example.com</p>
-          <p>Phone: +123 456 7890</p>
+                    <!-- Contact details (right) -->
+                    <div class="contact-details scroll-animate">
+                        <h3>Get In Touch</h3>
+                        <p> Wildlife Foundation Headquarters</p>
+                        <p> contact@wildlifefoundation.org</p>
+                        <p> +1 (555) 123-4567</p>
+                        <div class="social-links">
+                            <a href="#" aria-label="Facebook">
+                                <img src="./assets/icons/facebook.svg" alt="Facebook" width="20" height="20">
+                            </a>
+                            <a href="#" aria-label="Twitter">
+                                <img src="./assets/icons/twitter.png" alt="Twitter" width="20" height="20">
+                            </a>
+                            <a href="#" aria-label="Instagram">
+                                <img src="./assets/icons/instagram.png" alt="Instagram" width="20" height="20">
+                            </a>
+                            <a href="#" aria-label="YouTube">
+                                <img src="./assets/icons/youtube.png" alt="YouTube" width="20" height="20">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
-    </div>
-  </div>
 
-  <div class="footer-bottom">
-    <div class="logo">BrandName</div>
-    <div>&copy; 2025 BrandName. All rights reserved.</div>
-  </div>
-</footer>
+        <div class="footer-bottom">
+            <div class="logo">Wildheaven Foundation</div>
+            <div>&copy; 2010-2025 Wildlife Foundation. All rights reserved.</div>
+            <div class="footer-links">
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#terms">Terms of Service</a>
+                <a href="#donate" class="donate-button">Donate Now</a>
+            </div>
+        </div>
+    </footer>
 
-
+    <script src="script.js"></script>
 </body>
 </html>
